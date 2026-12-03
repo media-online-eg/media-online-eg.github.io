@@ -1,0 +1,18 @@
+:root{--c:#0f766e}*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f3f6f5;color:#16302b;padding-bottom:76px}
+header{color:#fff;padding:18px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:2}
+header h1{font-size:20px}.back{color:#fff;font-size:30px;text-decoration:none;line-height:1;transform:scaleX(-1)}
+main{padding:14px;max-width:640px;margin:auto}
+.hero{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;border-right:5px solid #0f766e}.hero h2{font-size:18px}.hero p{color:#5b7770;margin-top:6px;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:16px;padding:18px 10px;text-align:center;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;border-top:5px solid var(--c);box-shadow:0 2px 6px #0001}
+.card b{font-size:34px}.card small{color:#6b8780}.card.sm{padding:22px 8px;font-size:14px}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{background:#fff;border-radius:14px;padding:16px;display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:inherit;border-right:5px solid var(--c);box-shadow:0 2px 6px #0001}
+.row i{font-style:normal;font-size:24px;color:var(--c)}.dis{opacity:.6}.dis em{font-style:normal;font-size:12px;background:#e5eceb;border-radius:8px;padding:3px 8px}
+.crumb{color:#5b7770;font-size:13px;margin-bottom:12px}
+.fav{border:0;background:#fff;border-radius:12px;padding:10px 14px;margin-bottom:12px;font:inherit;box-shadow:0 2px 6px #0001}
+input{width:100%;padding:14px;border:2px solid #cfdcd9;border-radius:12px;font:inherit;margin-bottom:12px}
+.empty{text-align:center;color:#6b8780;padding:30px}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;display:flex;border-top:1px solid #dde7e5;padding:6px 0}
+nav a{flex:1;text-align:center;text-decoration:none;color:#6b8780;font-size:20px;display:flex;flex-direction:column}nav a span{font-size:11px}nav a.on{color:#0f766e;font-weight:700}
